@@ -1,0 +1,17 @@
+{
+  "idf.flashType": "UART",
+  "idf.flashBaudRate": "460800",
+  "idf.port": "detect",
+  "idf.adapterTargetName": "esp32s3",
+  "idf.customExtraVars": {
+    "IDF_TARGET": "esp32s3"
+  },
+  "C_Cpp.intelliSenseEngine": "default",
+  "clangd.arguments": [
+    "--background-index",
+    "--query-driver=**",
+    "--compile-commands-dir=c:\\Users\\wegi0\\Desktop\\TEST\\ESP32S3-RAMDISK-15KB-ESPIDF\\build"
+  ],
+  "clangd.path": "C:\\Espressif\\tools\\esp-clang\\esp-19.1.2_20250312\\esp-clang\\bin\\clangd.exe",
+  "idf.currentSetup": "V:\\esp\\v5.5.3\\esp-idf"
+}

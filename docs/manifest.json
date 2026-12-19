@@ -1,0 +1,16 @@
+{
+  "name": "ESP32S3-RAMDISK-15KB-ESPIDF (ESP32-S3)",
+  "version": "1.0.0",
+  "new_install_prompt_erase": true,
+  "builds": [
+    {
+      "chipFamily": "ESP32-S3",
+      "parts": [
+        {
+          "path": "firmware-v1.0.0.bin",
+          "offset": 0
+        }
+      ]
+    }
+  ]
+}
